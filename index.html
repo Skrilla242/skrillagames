@@ -7,8 +7,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="SkrillaGames">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="theme-color" content="#1a0c2b">
-<style>html{background:#241238;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}body{margin:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}[hidden]{display:none!important}</style>
+<meta name="theme-color" content="#000000">
+<style>html{background:#000000;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}body{margin:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}[hidden]{display:none!important}</style>
 <title>SkrillaGames</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="claude:search" content="SkrillaGames is a free, ad-free card and dice game app with Klondike solitaire, FreeCell, Spider and Golf solitaire, Five Dice, Word Grid, minesweeper, a wagon trail survival game, Texas Hold’em, falling blocks, a 3D maze shooter, a talking retro computer, 10 card magic tricks, Spades, Hearts, Euchre, Gin Rummy, Rummy, Deuces, blackjack and craps. Play against computer opponents, read the rules and strategy tips, and ask for hints. Play chips only, no real money.">
@@ -114,29 +114,31 @@ table.sc{margin-top:12px;font-size:13px}table.sc th,table.sc td{text-align:cente
 .doc{background:#0000a8;color:#fff;border:6px solid var(--line);border-radius:6px;padding:10px;font:20px/1.2 VT323,var(--mono)}
 .dbar{border-bottom:3px double #fff;padding-bottom:4px;text-align:center;font-size:18px}#dlog{height:400px;overflow-y:auto;overflow-wrap:anywhere}#dlog p{margin:10px 0}#dlog .you{color:#ffff55}
 #docForm{display:flex;gap:6px}#docForm input{flex:1;width:auto;background:#0000a8;color:#ffff55;border:2px solid #fff;border-radius:0;font:22px VT323,var(--mono)}#docForm input::placeholder{color:#a8a8ff}#docForm button{background:#a8a8a8;color:#000;border:0;border-radius:0;font:22px VT323,var(--mono)}
-/* 1980s skin in the sunset palette */
-:root{--bg:#241238;--panel:#32194d;--panel2:#40215f;--line:#8a4bb5;--fg:#fff4ec;--mute:#cdb6e0;--accent:#ff5d73;--accent2:#8ff0cb;--tint:#4a1d68;--on:#241238;--back:#5b2a86;--back2:#ff5d73;--red:#b51f45;--black:#241238;
+/* 1980s skin in black, green and red */
+:root{--bg:#000000;--panel:#0b170b;--panel2:#122612;--line:#2e8b3a;--fg:#f0fff0;--mute:#9fcf9f;--accent:#ff3b30;--accent2:#39d353;--tint:#0e2e10;--on:#000000;--back:#14471a;--back2:#ff3b30;--red:#c4161c;--black:#111111;
 --disp:'Press Start 2P',var(--mono);--body:VT323,var(--mono)}
-body{font-size:19px;line-height:1.3;background:linear-gradient(#1a0c2b,#241238 55%,#3b1a57) fixed}
+body{font-size:19px;line-height:1.3;background:linear-gradient(#000000,#000000 55%,#08200a) fixed}
 body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:40;background:repeating-linear-gradient(transparent 0 3px,#0000001f 3px 4px)}
-header{position:relative;border-bottom:4px solid var(--accent);box-shadow:0 4px 0 var(--accent2);background:linear-gradient(#1a0c2b,#5b2a86)}
+header{position:relative;border-bottom:4px solid var(--accent);box-shadow:0 4px 0 var(--accent2);background:linear-gradient(#000000,#14471a)}
 h1{font:400 1rem/1.5 var(--disp);text-shadow:3px 3px 0 var(--accent)}h1 span{color:var(--accent2)}
 h2{font:400 .95rem/1.5 var(--disp);text-shadow:2px 2px 0 var(--accent)}h3{font:400 .8rem/1.6 var(--disp);color:var(--accent2);margin:20px 0 8px}
 .eyebrow{font:16px var(--body);border-radius:0}
-button,.shop{font:20px/1.1 var(--body);border-radius:0;border:2px solid var(--line);box-shadow:3px 3px 0 #12081f}
+button,.shop{font:20px/1.1 var(--body);border-radius:0;border:2px solid var(--line);box-shadow:3px 3px 0 #0b3d0b}
 button:active:not(:disabled){transform:translate(3px,3px);box-shadow:none}
 button.pri,.shop{border-color:var(--accent);box-shadow:3px 3px 0 var(--accent2)}
 .tile{border-radius:0;border-color:var(--accent2);box-shadow:4px 4px 0 var(--accent)}.tile b{font:400 .68rem/1.6 var(--disp);overflow-wrap:anywhere}.tile span{font-size:17px}
 .c,.die,button.die,button.ms{box-shadow:none}.c{border-radius:3px}button.ms{font:700 20px var(--mono);border:3px solid;border-color:#fff #7b7b7b #7b7b7b #fff}button.ms.o{border-width:1px;border-color:#8a8a8a}
 .note{font-size:17px}.stat,.seat,.hseat,.scores,table{font-size:17px}.hseat b{font-size:17px}.hseat{line-height:1.1}
 .table,.pit,.board,.htable,.stage,.stats span,.stat,.hint,input,.hseat{border-radius:0}
-.crt{background:#1a0c2b;color:#8ff0cb;border-radius:0}.crt button{background:#1a0c2b;color:#8ff0cb;border-color:#8ff0cb}.crt button:active{background:#8ff0cb;color:#1a0c2b}.crt progress{accent-color:#8ff0cb}
-.retro .bar{background:linear-gradient(90deg,#5b2a86,#ff5d73)}button.ms.mark{outline-color:#5b2a86}
-.counters b{color:#8ff0cb}.tlog{border-color:#8a4bb5}
-.horizon{height:48px;margin:-16px -16px 8px;overflow:hidden;border-bottom:3px solid var(--accent)}.horizon::before{content:'';display:block;height:100%;background:repeating-linear-gradient(90deg,transparent 0 38px,#8ff0cb66 38px 40px),repeating-linear-gradient(transparent 0 12px,#8ff0cb66 12px 14px);transform:perspective(90px) rotateX(35deg) scaleX(1.4);transform-origin:center top}
+.crt{background:#000000;color:#39d353;border-radius:0}.crt button{background:#000000;color:#39d353;border-color:#39d353}.crt button:active{background:#39d353;color:#000000}.crt progress{accent-color:#39d353}
+.retro .bar{background:linear-gradient(90deg,#14471a,#ff3b30)}button.ms.mark{outline-color:#14471a}
+.counters b{color:#39d353}.tlog{border-color:#2e8b3a}
+.horizon{height:48px;margin:-16px -16px 8px;overflow:hidden;border-bottom:3px solid var(--accent)}.horizon::before{content:'';display:block;height:100%;background:repeating-linear-gradient(90deg,transparent 0 38px,#39d35366 38px 40px),repeating-linear-gradient(transparent 0 12px,#39d35366 12px 14px);transform:perspective(90px) rotateX(35deg) scaleX(1.4);transform-origin:center top}
+.hseat{min-width:0;overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <div id="app"></div>
+<script src="peerjs.min.js"></script>
 <script>
 "use strict";
 const $=document.getElementById('app'),S=['♠','♥','♦','♣'],SN=['spades','hearts','diamonds','clubs'],NAMES=['You','West','Partner','East'];
@@ -159,7 +161,7 @@ function save(){chips=Math.round(chips*100)/100;try{localStorage.setItem('skrill
 const INFO={
 solitaire:{name:'Solitaire',icon:'♠',sub:'Klondike, 1 player',rules:['Goal: move all 52 cards to the four foundations, each suit from Ace up to King.','Seven columns are dealt with 1 to 7 cards. Only the top card starts face up.','In the columns, build downward in alternating colors, such as a red 6 on a black 7.','You can move a face-up run of cards together. Only a King, or a run starting with a King, may fill an empty column.','Tap the stock to draw 1 or 3 cards. When it runs out, tap it again to recycle the waste.','Controls: tap a card, then tap where it goes. Tap the same card twice to send it automatically.'],tips:['Turning over face-down cards matters more than anything else. Prefer moves that reveal one.','Work on the columns with the most face-down cards first.','Don’t empty a column unless a King is ready to use it.','Play Aces and 2s to the foundation right away. Be slower with higher cards you may still need to build on.','With a choice of red or black King, pick the one that lets you move the Queens you can see.']},
 spades:{name:'Spades',icon:'♠',sub:'You and a partner',rules:['4 players in 2 teams. Partners sit across from each other. Each gets 13 cards.','Each player bids the number of tricks they expect to take. A team’s two bids are added together.','Follow the suit that was led if you can. Otherwise play anything. Spades are always trump.','You can’t lead spades until one has been played on another suit, unless you hold only spades.','Making your team bid scores 10 per trick bid, plus 1 per extra trick (a “bag”). Every 10 bags costs 100.','Missing your bid loses 10 per trick bid.','Nil means you bid zero tricks: +100 if you take none, −100 if you take any.','First team to 500 wins. A team that drops to −200 loses.'],tips:['Count Aces and most Kings as tricks. Add one for each spade beyond three.','Bid Nil only with low spades and low cards in every suit.','If your partner is winning the trick, throw a low card.','Once your team has made its bid, duck tricks to avoid bags.','When your partner bids Nil, play high to cover them.']},
-hearts:{name:'Hearts',icon:'♥',sub:'Lowest score wins',rules:['4 players, 13 cards each, no teams.','Before each hand you pass 3 cards: left, right, across, then no pass, and repeat.','The 2♣ leads the first trick. Follow suit if you can. There are no trumps.','No point cards on the first trick unless you have nothing else.','You can’t lead hearts until one has been discarded, unless you hold only hearts.','Each heart is 1 point and the Q♠ is 13.','Shoot the moon: take all 26 points and every opponent gets 26 instead.','The game ends when someone reaches 100. The lowest score wins.'],tips:['Pass high hearts and dangerous spades (Q, K, A) if you have few spades to protect them.','Empty a suit early so you can dump points when it is led.','Keep low cards to get out of the lead late in the hand.','Lead low spades to force out the Q♠ when you don’t hold it.','If one player is taking every point, take one heart yourself to stop a moon shot.']},
+hearts:{name:'Hearts',icon:'♥',sub:'Lowest score wins',rules:['4 players, 13 cards each, no teams.','Before each hand you pass 3 cards: left, right, across, then no pass, and repeat.','The 2♣ leads the first trick. Follow suit if you can. There are no trumps.','No point cards on the first trick unless you have nothing else.','You can’t lead hearts until one has been discarded, unless you hold only hearts.','Each heart is 1 point and the Q♠ is 13.','Shoot the moon: take all 26 points and every opponent gets 26 instead.','The game ends when someone reaches 100. The lowest score wins.','With friends (on the web link): tap Invite friends, then email or copy the link. Up to 3 can join, and the computer fills empty seats. The host must keep the Hearts screen open.'],tips:['Pass high hearts and dangerous spades (Q, K, A) if you have few spades to protect them.','Empty a suit early so you can dump points when it is led.','Keep low cards to get out of the lead late in the hand.','Lead low spades to force out the Q♠ when you don’t hold it.','If one player is taking every point, take one heart yourself to stop a moon shot.']},
 euchre:{name:'Euchre',icon:'♦',sub:'Bowers, trump, partners',rules:['4 players in 2 teams. 24 cards (9 through Ace). 5 cards each.','One card is turned up. Each player may order it up as trump or pass. The dealer picks it up and discards one.','If all pass, players may name a different suit. The dealer must choose if it gets back to them.','The Jack of trump (right bower) is highest. The other Jack of the same color (left bower) is second and counts as trump.','Follow suit if you can. Highest trump wins, otherwise highest card of the suit led.','The team that picked trump needs 3 of 5 tricks: 1 point for 3 or 4, and 2 for all 5.','If they take fewer than 3, they are “euchred” and the other team gets 2.','Going alone (without your partner) and taking all 5 scores 4. First to 10 wins.'],tips:['Call trump with about 3 trump, or 2 strong ones plus an off-suit Ace.','Be careful ordering up a card into the opposing dealer’s hand.','If your partner called trump, lead trump.','Lead off-suit Aces early, before others run out of that suit.','Go alone when you hold both bowers and strong backup.']},
 blackjack:{name:'Blackjack',icon:'♣',sub:'Beat the dealer',rules:['Get closer to 21 than the dealer without going over.','Number cards count their value, face cards 10, and Aces 1 or 11.','Hit to take a card, stand to stop. Double doubles your bet for exactly one more card.','Split a pair into two hands with a second bet. Split Aces get one card each.','Blackjack (Ace plus a 10-value card on the deal) pays 3 to 2.','The dealer draws to 16 and stands on all 17s. A tie returns your bet.','This table uses 6 decks. There is no insurance or surrender.'],tips:['Always split Aces and 8s. Never split 10s or 5s.','Stand on hard 17 or more.','With 12 to 16, stand if the dealer shows 2–6 (hit 12 against 2 or 3). Hit against 7 through Ace.','Double 11 against anything but an Ace, and 10 against 2 through 9.','Never take insurance at tables that offer it.','The house keeps an edge even with perfect play.']},
 craps:{name:'Craps',icon:'⚅',sub:'Dice, play chips',rules:['The first roll is the come-out. On Pass Line, 7 or 11 wins and 2, 3 or 12 loses.','Any other number becomes the point. Pass wins if the point rolls again before a 7.','Don’t Pass is the reverse: 2 or 3 wins, 12 pushes, 7 or 11 loses. After a point, 7 wins.','Odds: an extra bet behind Pass or Don’t Pass after a point, paid at true odds.','Come works like a new Pass bet placed while a point is on.','Place bets win each time their number rolls before a 7. They are off on the come-out roll. 4/10 pay 9:5, 5/9 pay 7:5, 6/8 pay 7:6.','Field is one roll: 3, 4, 9, 10, 11 pay even money, 2 and 12 pay double.','Any 7 is one roll and pays 4 to 1.'],tips:['Best bets: Pass or Don’t Pass (about 1.4% house edge) plus Odds, which have no house edge.','Place 6 and 8 are reasonable (about 1.5% edge).','Avoid Any 7 (about 16.7% edge). The Field (about 5.6% with these payouts) is poor too.','Dice have no memory. No number is ever “due”.','Set a chip limit before you start and stop when you reach it.']}};
@@ -231,7 +233,8 @@ function check(k){const g=G[k];if(!g||!player)return;
  else if((k==='spades'||k==='euchre'||k==='gin'||k==='rummy')&&g.phase==='over'&&g.score[0]>g.score[1])done(g.score[0]-g.score[1]);
  else if(k==='dice'&&dice.done(g))done(dice.total(g));
  else if(k==='words'&&g.over&&words.score(g)>0)done(words.score(g))}
-function saveName(){const v=$.querySelector('#name').value.trim().replace(/\s+/g,' ').slice(0,16);if(!v)return;player=v;editName=false;try{localStorage.setItem('skrilla-name',v)}catch(e){}render()}
+function saveName(){const v=$.querySelector('#name').value.trim().replace(/\s+/g,' ').slice(0,16);if(!v)return;player=v;editName=false;try{localStorage.setItem('skrilla-name',v)}catch(e){}if(!netInvite())render()}
+function netInvite(){const t=new URLSearchParams(location.search).get('table');if(!t||!/^[a-z0-9]{10}$/.test(t)||!window.Peer||!player||NET)return false;netJoin(t);return true}
 const nameForm=()=>`<form id="nameForm"><label for="name">${player?'Change your user name':'Create a user name to start'}</label><div class="row"><input id="name" maxlength="16" autocomplete="off" value="${esc(player)}"><button type="button" class="pri" data-n="save">Save name</button></div></form>`;
 $.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='docForm'){doctor.send();render();const i=$.querySelector('#say');i&&i.focus()}else saveName()});
 (async()=>{const c=window.claude;if(!c)return;const db=await c.use('db');if(!db)return;col=db.collection('boards');
@@ -251,7 +254,7 @@ function render(){clearTimeout(timer);
  if(view==='rules'){const i=INFO[ruleTab];$.innerHTML=`<header><h2>Rules and strategy</h2>${'<button data-go="lobby">Games</button>'}</header><div class="row">${ORDER.map(k=>`<button ${k===ruleTab?'class="pri" aria-pressed="true"':''} data-tab="${k}">${INFO[k].name}</button>`).join('')}</div><h3>How to play ${i.name}</h3>${ul(i.rules)}<h3>Strategy tips</h3>${ul(i.tips)}<button class="wide pri" data-go="${ruleTab}">Play ${i.name}</button>`;return}
  if(view==='magic'){$.innerHTML=`<header><h2>Magic tricks</h2><button data-go="lobby">Games</button></header><p>10 card tricks that need no sleight of hand. Practice each one alone first.</p>${TRICKS.map(([t,w,st],i)=>`<details><summary>${i+1}. ${t}</summary><p>${w}</p><ol>${st.map(x=>`<li>${x}</li>`).join('')}</ol></details>`).join('')}`;return}
  const g=GAMES[view];
- $.innerHTML=`<header><h2>${INFO[view].name}</h2><button data-go="lobby">Games</button></header>${g.draw()}<div class="row">${btn('Hint','hint')}${btn('New game','new')}</div>${hintText?`<div class="hint" role="status">${hintText}</div>`:''}<details data-k="rules" ${rulesOpen?'open':''}><summary>How to play ${INFO[view].name}</summary>${ul(INFO[view].rules)}</details><details data-k="tips" ${tipsOpen?'open':''}><summary>Strategy tips</summary>${ul(INFO[view].tips)}</details>`;
+ $.innerHTML=`<header><h2>${INFO[view].name}</h2><button data-go="lobby">Games</button></header>${g.draw()}<div class="row">${btn('Hint','hint')}${view==='hearts'&&NET&&NET.role==='guest'?'':btn('New game','new')}</div>${hintText?`<div class="hint" role="status">${hintText}</div>`:''}<details data-k="rules" ${rulesOpen?'open':''}><summary>How to play ${INFO[view].name}</summary>${ul(INFO[view].rules)}</details><details data-k="tips" ${tipsOpen?'open':''}><summary>Strategy tips</summary>${ul(INFO[view].tips)}</details>`;
  $.querySelectorAll('details[data-k]').forEach(d=>d.ontoggle=()=>{if(d.dataset.k==='rules')rulesOpen=d.open;else tipsOpen=d.open});
  g.tick&&g.tick();check(view)}
 $.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
@@ -372,39 +375,112 @@ const spades=trickGame('spades',{
   const av=this.avoid(g,0);return `Play ${label(this.choose(g,0,av))}. ${av?'You want to avoid this trick.':'You want to win tricks cheaply and let your partner keep the ones they are winning.'}`}
 });
 
+/* ---------- Hearts with friends: the host's device runs the game, friends connect by invite link ---------- */
+const SITE='https://skrilla242.github.io/skrillagames/';
+let NET=null;
+const netId=c=>'skrillagames-'+c, cv=c=>c.s+','+c.r;
+const netCode=()=>[...crypto.getRandomValues(new Uint8Array(10))].map(n=>'abcdefghjkmnpqrstuvwxyz23456789'[n%31]).join('');
+const netLink=()=>(location.protocol.startsWith('http')?location.origin+location.pathname:SITE)+'?table='+NET.code;
+function netRefresh(){if(view==='hearts')render();else netSend()}
+function netClose(){if(!NET)return;const n=NET;NET=null;clearInterval(n.beat);try{n.peer.destroy()}catch(e){}try{history.replaceState(null,'',location.pathname)}catch(e){}}
+function netSend(){if(!NET||NET.role!=='host'||!G.hearts)return;for(const[p,s]of Object.entries(NET.seats))try{s.conn.send({t:'state',s:netView(G.hearts,+p)})}catch(e){}}
+/* what one seat is allowed to see, turned so that seat sits at the bottom */
+function netView(g,me){const rot=a=>a.map((_,i)=>a[(i+me)%4]),rel=p=>(p-me+4)%4;
+ return{phase:g.phase,dir:g.dir,hand:g.hand,broken:g.broken,first:g.first,moon:g.moon<0||g.moon===undefined?-1:rel(g.moon),turn:rel(g.turn),
+  score:rot(g.score),taken:rot(g.taken),history:(g.history||[]).map(rot),counts:rot(g.hands.map(h=>h.length)),
+  names:rot([0,1,2,3].map(p=>p===0?player.slice(0,12):NET.seats[p]?NET.seats[p].name:'')),
+  mine:g.hands[me].map(cv),got:g.phase==='pass'?[]:((g.gots||[])[me]||[]).map(cv),sent:!!(g.passed||{})[me],
+  trick:g.trick.map(t=>({p:rel(t.p),c:cv(t.c)})),last:g.last?{w:rel(g.last.w),cards:g.last.cards.map(cv)}:null}}
+/* rebuild a state from the host, keeping only numbers, known words and short names */
+function netState(s,old){const n=x=>Number(x)||0,card1=v=>{const[a,b]=String(v).split(',');return{s:Math.min(3,Math.max(0,n(a)|0)),r:Math.min(14,Math.max(2,n(b)|0))}},four=a=>[0,1,2,3].map(i=>n(a[i]));
+ const mine=s.mine.slice(0,13).map(card1),got=new Set(s.got.map(String));
+ const g={phase:['pass','play','trickEnd','handEnd','over'].includes(s.phase)?s.phase:'play',dir:n(s.dir),hand:n(s.hand),broken:!!s.broken,first:!!s.first,moon:n(s.moon),turn:n(s.turn)&3,trump:-1,out:-1,
+  score:four(s.score),taken:four(s.taken),won:[0,0,0,0],history:s.history.slice(0,100).map(four),names:[0,1,2,3].map(i=>String(s.names[i]||'').slice(0,12)),sent:!!s.sent,
+  hands:[mine,...[1,2,3].map(i=>Array.from({length:Math.min(13,n(s.counts[i]))},()=>({s:0,r:0})))],got:mine.filter(c=>got.has(cv(c))),
+  trick:s.trick.slice(0,4).map(t=>({p:n(t.p)&3,c:card1(t.c)})),last:s.last?{w:n(s.last.w)&3,cards:s.last.cards.slice(0,4).map(card1)}:null};
+ const keep=old&&old.sel&&g.phase==='pass'&&!g.sent?old.sel.map(cv):[];g.sel=mine.filter(c=>keep.includes(cv(c)));g.rec=!!(old&&old.rec&&g.phase==='over');return g}
+function netHost(){if(NET||!window.Peer)return;const code=netCode(),peer=new Peer(netId(code));const net=NET={role:'host',code,peer,seats:{},was:{},status:'Opening your table…'};
+ peer.on('open',()=>{net.status='';netRefresh()});
+ peer.on('disconnected',()=>{if(NET===net&&!peer.destroyed)setTimeout(()=>{if(NET===net&&!peer.destroyed&&peer.disconnected)peer.reconnect()},2000)});
+ peer.on('error',e=>{if(NET!==net)return;net.status='Connection problem ('+String(e.type).replace(/[^a-z-]/gi,'')+'). If friends cannot join, close the table and invite again.';netRefresh()});
+ peer.on('connection',conn=>{let seat=0;
+  conn.on('data',m=>{if(NET!==net||!m)return;
+   if(m.t==='hello'&&!seat){const name=String(m.name||'Friend').slice(0,12);seat=[net.was[name],1,2,3].find(p=>p&&!net.seats[p])||0;
+    if(!seat){conn.send({t:'full'});return}net.seats[seat]={conn,name,seen:Date.now()};net.was[name]=seat;netRefresh();return}
+   const me=net.seats[seat];if(!me||me.conn!==conn)return;me.seen=Date.now();
+   if(m.t==='ping'){conn.send({t:'pong'});return}
+   if(m.t==='bye'){netDrop(seat,conn);return}
+   const g=G.hearts,has=v=>g.hands[seat].find(c=>cv(c)===v);
+   if(m.t==='play'&&g.phase==='play'&&g.turn===seat){const c=has(m.card);if(c&&hearts.legal(g,seat).includes(c)){hearts.play(g,seat,c);netRefresh()}}
+   else if(m.t==='pass'&&g.phase==='pass'&&Array.isArray(m.cards)){const cs=[...new Set(m.cards)].map(has).filter(Boolean);if(cs.length===3){g.passed[seat]=cs;hearts.tryPass(g);netRefresh()}}});
+  conn.on('close',()=>netDrop(seat,conn))});
+ net.beat=setInterval(()=>{for(const[p,s]of Object.entries(net.seats))if(Date.now()-s.seen>30000)netDrop(+p,s.conn)},5000)}
+/* a friend who leaves is replaced by the computer */
+function netDrop(p,conn){if(!NET||!NET.seats[p]||NET.seats[p].conn!==conn)return;delete NET.seats[p];try{conn.close()}catch(e){}const g=G.hearts;if(g.passed)delete g.passed[p];hearts.tryPass(g);netRefresh()}
+function netJoin(code){netClose();const peer=new Peer(),net=NET={role:'guest',code,peer,status:'Joining the table…',seen:Date.now()};G.hearts={wait:true};view='hearts';
+ const lost=why=>{if(NET!==net||net.lost)return;net.lost=true;net.status=why||'Connection lost. The host may have closed the page.';netRefresh()};
+ peer.on('open',()=>{const conn=net.conn=peer.connect(netId(code),{serialization:'json',reliable:true});
+  conn.on('open',()=>conn.send({t:'hello',name:player}));
+  conn.on('data',m=>{if(NET!==net||!m)return;net.seen=Date.now();if(m.t==='full')lost('That table is full.');
+   else if(m.t==='state'){net.status='';net.lost=false;const old=G.hearts,g=netState(m.s,old);const same=JSON.stringify({...g,sel:0,rec:0})===old.key;g.key=JSON.stringify({...g,sel:0,rec:0});if(!same){G.hearts=g;hintText='';if(view==='hearts')render()}}});
+  conn.on('close',()=>lost())});
+ peer.on('error',e=>lost(e.type==='peer-unavailable'?'That table is not open. Ask your friend to open Hearts and send a new invite.':'Could not connect. Check your internet and try again.'));
+ net.beat=setInterval(()=>{if(net.conn&&net.conn.open)net.conn.send({t:'ping'});if(Date.now()-net.seen>20000)lost()},4000);render()}
+function netPanel(){
+ if(!NET)return window.Peer?`<div class="row">${btn('Invite friends to this table','host')}</div>`:`<p class="note">To play Hearts with friends, open <a href="${SITE}" target="_blank" rel="noopener">your web link</a>.</p>`;
+ if(NET.role==='guest')return `<div class="hint">${NET.status||'You are at your friend’s table.'}<div class="row">${NET.lost?btn('Rejoin','rejoin',1):''}${btn('Leave table','leave')}</div></div>`;
+ const link=netLink(),mail='mailto:?subject='+encodeURIComponent('Play Hearts with me on SkrillaGames')+'&body='+encodeURIComponent(player+' invited you to a game of Hearts. Open this link to join:\n\n'+link+'\n\nIt works while my game page is open.');
+ const who=Object.values(NET.seats).map(s=>esc(s.name)).join(', ');
+ return `<div class="hint">${NET.status||(who?'Joined: '+who+'. Empty seats are played by the computer.':'Your table is open. Send the invite, then keep this Hearts screen open.')}<div class="row">${NET.status&&NET.status.startsWith('Opening')?'':`<a class="shop" href="${mail}">Email invite</a>${btn('Copy link','copy')}`}${btn('Close table','leave')}</div><div class="note" style="overflow-wrap:anywhere;user-select:all">${link}</div></div>`}
+addEventListener('visibilitychange',()=>{if(document.hidden||!NET)return;NET.seen=Date.now();if(NET.seats)for(const s of Object.values(NET.seats))s.seen=Date.now();if(NET.role==='host'&&NET.peer.disconnected&&!NET.peer.destroyed)NET.peer.reconnect()});
+
 /* hearts */
 const pts=c=>c.s===1?1:(c.s===0&&c.r===12?13:0);
 const hearts=trickGame('hearts',{
- start(){G.hearts={score:[0,0,0,0],hand:0,note:'',history:[]};this.deal(G.hearts)},
- deal(g){g.hands=deal(deck(),13);g.trump=-1;g.trick=[];g.won=[0,0,0,0];g.taken=[0,0,0,0];g.broken=false;g.first=true;g.sel=[];g.got=[];g.last=null;g.out=-1;g.dir=[1,3,2,0][g.hand%4];if(g.dir){g.phase='pass';g.turn=0}else this.begin(g)},
+ start(){if(NET&&NET.role==='guest')return;G.hearts={score:[0,0,0,0],hand:0,note:'',history:[]};this.deal(G.hearts)},
+ deal(g){g.hands=deal(deck(),13);g.trump=-1;g.trick=[];g.won=[0,0,0,0];g.taken=[0,0,0,0];g.broken=false;g.first=true;g.sel=[];g.got=[];g.gots=[];g.passed={};g.moon=-1;g.last=null;g.out=-1;g.dir=[1,3,2,0][g.hand%4];if(g.dir){g.phase='pass';g.turn=0}else this.begin(g)},
  begin(g){g.phase='play';g.turn=g.hands.findIndex(h=>h.some(c=>c.s===3&&c.r===2))},
  leads(g,h){if(g.first){const two=h.filter(c=>c.s===3&&c.r===2);if(two.length)return two}const n=h.filter(c=>c.s!==1);return g.broken||!n.length?h:n},
  legal(g,p){const h=g.hands[p];if(!g.trick.length)return this.leads(g,h);const f=h.filter(c=>c.s===g.trick[0].c.s);if(f.length)return f;if(g.first){const n=h.filter(c=>!pts(c));if(n.length)return n}return h},
  onPlay(g,c){if(c.s===1)g.broken=true},
  collect(g,w){g.last={w,cards:g.trick.map(t=>t.c)};g.got=[];g.taken[w]+=g.trick.reduce((a,t)=>a+pts(t.c),0)},
  picks(h){const sp=h.filter(c=>c.s===0).length,w=c=>c.r+(c.s===0&&c.r>=12&&sp<5?20:0)+(c.s===1?3:0)+(c.s===0&&c.r<12?-8:0);return[...h].sort((a,b)=>w(b)-w(a)).slice(0,3)},
- doPass(g){const give=g.hands.map((h,p)=>p===0?g.sel:this.picks(h));give.forEach((cs,p)=>g.hands[p]=g.hands[p].filter(c=>!cs.includes(c)));give.forEach((cs,p)=>g.hands[(p+g.dir)%4].push(...cs));g.got=give[(4-g.dir)%4];g.sel=[];this.begin(g)},
+ doPass(g){const give=g.hands.map((h,p)=>p===0?g.sel:g.passed[p]||this.picks(h));give.forEach((cs,p)=>g.hands[p]=g.hands[p].filter(c=>!cs.includes(c)));give.forEach((cs,p)=>g.hands[(p+g.dir)%4].push(...cs));g.gots=[0,1,2,3].map(p=>give[(p-g.dir+4)%4]);g.got=g.gots[0];g.sel=[];g.passed={};this.begin(g)},
+ tryPass(g){if(g.phase!=='pass'||!g.passed[0]||Object.keys(NET?NET.seats:{}).some(p=>!g.passed[p]))return;g.sel=g.passed[0];this.doPass(g)},
+ tick(){const g=G.hearts;netSend();if(NET&&NET.role==='guest')return;
+  if(g.phase==='trickEnd')timer=setTimeout(()=>{this.endTrick(g);hintText='';render()},1600);
+  else if(g.phase==='play'&&g.turn!==0&&!(NET&&NET.seats[g.turn]))timer=setTimeout(()=>{this.ai(g,g.turn);render()},700)},
  pick(g,p){const L=this.legal(g,p);
   if(g.trick.length&&L[0].s!==g.trick[0].c.s){const q=L.find(c=>c.s===0&&c.r===12);if(q)return q;const h=L.filter(c=>c.s===1).sort((a,b)=>b.r-a.r)[0];return h||[...L].sort((a,b)=>b.r-a.r)[0]}
   if(!g.trick.length){const safe=L.filter(c=>!(c.s===0&&c.r>=12));return[...(safe.length?safe:L)].sort((a,b)=>a.r-b.r)[0]}
   const q=L.find(c=>c.s===0&&c.r===12);if(q&&g.trick.some(t=>t.c.s===0&&t.c.r>12))return q;
   const c=this.choose(g,p,true);if(c===q&&L.length>1)return L.find(x=>x!==q);return c},
  ai(g,p){this.play(g,p,this.pick(g,p))},
- score(g){const moon=g.taken.indexOf(26);const add=g.taken.map((t,p)=>moon<0?t:(p===moon?0:26));add.forEach((n,p)=>g.score[p]+=n);(g.history=g.history||[]).push(add);g.hand++;
+ score(g){const moon=g.taken.indexOf(26);g.moon=moon;const add=g.taken.map((t,p)=>moon<0?t:(p===moon?0:26));add.forEach((n,p)=>g.score[p]+=n);(g.history=g.history||[]).push(add);g.hand++;
   const min=Math.min(...g.score),over=Math.max(...g.score)>=100&&g.score.filter(s=>s===min).length===1;g.phase=over?'over':'handEnd';
   g.note=(moon<0?`Hand over. You took ${g.taken[0]} points.`:`${NAMES[moon]==='Partner'?'North':NAMES[moon]} shot the moon!`)+(over?` ${g.score[0]===min?'You win!':['You','West','North','East'][g.score.indexOf(min)]+' wins.'}`:'')},
- act(a,v){const g=G.hearts;
-  if(a==='card'){const c=this.find(g,v);if(!c)return;if(g.phase==='pass'){const i=g.sel.indexOf(c);if(i>=0)g.sel.splice(i,1);else if(g.sel.length<3)g.sel.push(c)}else if(g.phase==='play'&&g.turn===0)this.play(g,0,c)}
-  else if(a==='pass'&&g.sel.length===3)this.doPass(g);else if(a==='deal')this.deal(g)},
- draw(){const g=G.hearts,nm=['You','West','North','East'],over=g.phase==='handEnd'||g.phase==='over',low=Math.min(...g.score);
+ act(a,v){const g=G.hearts,guest=NET&&NET.role==='guest';
+  if(a==='host')return netHost();
+  if(a==='leave'){if(guest&&NET.conn&&NET.conn.open)NET.conn.send({t:'bye'});netClose();if(guest)this.start();return}
+  if(a==='rejoin')return netJoin(NET.code);
+  if(a==='copy'){const t=netLink();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{hintText='Link copied.';render()},()=>{hintText='Press and hold the link to copy it.';render()});return}
+  if(g.wait||guest&&NET.lost)return;
+  const sent=guest?g.sent:!!g.passed[0];
+  if(a==='card'){const c=this.find(g,v);if(!c)return;if(g.phase==='pass'){if(sent)return;const i=g.sel.indexOf(c);if(i>=0)g.sel.splice(i,1);else if(g.sel.length<3)g.sel.push(c)}else if(g.phase==='play'&&g.turn===0&&this.legal(g,0).includes(c)){if(guest)NET.conn.send({t:'play',card:cv(c)});else this.play(g,0,c)}}
+  else if(a==='pass'&&g.sel.length===3&&!sent){if(guest){g.sent=true;g.key='';NET.conn.send({t:'pass',cards:g.sel.map(cv)})}else{g.passed[0]=[...g.sel];this.tryPass(g)}}
+  else if(a==='deal'&&!guest)this.deal(g)},
+ draw(){const g=G.hearts;if(g.wait)return netPanel();
+  const guest=NET&&NET.role==='guest',sent=guest?g.sent:!!g.passed[0];
+  const nm=['You','West','North','East'].map((d,i)=>{const n=!i||!NET?'':guest?g.names[i]:NET.seats[i]?NET.seats[i].name:'';return n?esc(n):d}),over=g.phase==='handEnd'||g.phase==='over',low=Math.min(...g.score);
+  const winner=g.score.indexOf(low),result=(g.moon<0?`Hand over. You took ${g.taken[0]} points.`:g.moon?`${nm[g.moon]} shot the moon!`:'You shot the moon!')+(g.phase==='over'?winner?` ${nm[winner]} wins.`:' You win!':'');
   const best=g.trick.length?this.best(g).p:-1,who=p=>nm[p]+(p?' takes':' take');
-  const msg=over?g.note:g.phase==='pass'?`Pick 3 cards to pass ${{1:'left, to West',3:'right, to East',2:'across, to North'}[g.dir]}.`:g.phase==='trickEnd'?who(best)+' the trick.':g.turn===0?(g.got.length?'Outlined cards were passed to you. Your turn.':'Your turn.'):nm[g.turn]+' is playing.';
+  const msg=over?result:g.phase==='pass'?(sent?'Cards chosen. Waiting for the others.':`Pick 3 cards to pass ${{1:'left, to ',3:'right, to ',2:'across, to '}[g.dir]+nm[g.dir]}.`):g.phase==='trickEnd'?who(best)+' the trick.':g.turn===0?(g.got.length?'Outlined cards were passed to you. Your turn.':'Your turn.'):nm[g.turn]+' is playing.';
   const seat=p=>`<div class="hseat s${p}${g.turn===p&&!over&&g.phase!=='pass'?' on':''}"><b>${nm[p]}${g.score[p]===low&&g.history&&g.history.length?' ★':''}</b><span><strong>${g.score[p]}</strong> pts</span><span class="${g.taken[p]?'hot':''}">+${g.taken[p]} hand</span>${p?`<span>${g.hands[p].length} cards</span>`:''}</div>`;
   const slot=p=>{const t=g.trick.find(x=>x.p===p);return `<div class="hslot t${p}">${t?card(t.c,{cls:g.phase==='trickEnd'&&p===best?'go':''}):''}</div>`};
   const hand=[...g.hands[0]].sort((a,b)=>[3,2,0,1].indexOf(a.s)-[3,2,0,1].indexOf(b.s)||a.r-b.r);
-  const playing=g.phase==='play'&&g.turn===0,legal=playing?this.legal(g,0):null,active=playing||g.phase==='pass';
-  return `<div class="stats"><span><b>${g.hand+(over?0:1)}</b>Hand</span><span><b>${g.dir&&!over?{1:'Left',3:'Right',2:'Across'}[g.dir]:'Hold'}</b>Pass</span><span><b class="${g.broken?'hot':''}">${g.broken?'♥ Broken':'♥ Closed'}</b>Hearts</span></div><div class="htable">${[0,1,2,3].map(seat).join('')}${[0,1,2,3].map(slot).join('')}</div><div class="msg" aria-live="polite">${msg}</div>${g.phase==='pass'?`<div class="row">${btn(`Pass cards (${g.sel.length}/3)`,'pass',1,g.sel.length!==3)}</div>`:''}${g.phase==='handEnd'?`<div class="row">${btn('Deal next hand','deal',1)}</div>`:''}<div class="grid7">${hand.map(c=>{const ok=!legal||legal.includes(c);return card(c,{a:active&&ok?`data-a="card" data-v="${c.s},${c.r}"`:'disabled',cls:(g.sel.includes(c)?'sel':'')+(ok?'':' dim')+(g.got.includes(c)?' got':'')})}).join('')}</div>${g.last&&!over?`<div class="melds"><span class="note">Last trick, ${nm[g.last.w]}:</span>${mini(g.last.cards)}</div>`:''}${g.history&&g.history.length?`<table class="sc"><thead><tr><th>Hand</th>${nm.map(n=>`<th>${n}</th>`).join('')}</tr></thead><tbody>${g.history.map((r,i)=>`<tr><td>${i+1}</td>${r.map(n=>`<td>${n}</td>`).join('')}</tr>`).join('')}<tr><th>Total</th>${g.score.map(n=>`<th>${n}</th>`).join('')}</tr></tbody></table>`:''}`},
- hint(){const g=G.hearts;if(g.phase==='pass')return 'Consider passing '+this.picks(g.hands[0]).map(label).join(', ')+'.';if(g.phase!=='play'||g.turn!==0)return 'Wait for your turn.';return `Play ${label(this.pick(g,0))} to stay clear of points.`}
+  const playing=g.phase==='play'&&g.turn===0,legal=playing?this.legal(g,0):null,active=playing||g.phase==='pass'&&!sent;
+  return netPanel()+`<div class="stats"><span><b>${g.hand+(over?0:1)}</b>Hand</span><span><b>${g.dir&&!over?{1:'Left',3:'Right',2:'Across'}[g.dir]:'Hold'}</b>Pass</span><span><b class="${g.broken?'hot':''}">${g.broken?'♥ Broken':'♥ Closed'}</b>Hearts</span></div><div class="htable">${[0,1,2,3].map(seat).join('')}${[0,1,2,3].map(slot).join('')}</div><div class="msg" aria-live="polite">${msg}</div>${g.phase==='pass'&&!sent?`<div class="row">${btn(`Pass cards (${g.sel.length}/3)`,'pass',1,g.sel.length!==3)}</div>`:''}${g.phase==='handEnd'?guest?'<p class="note">Waiting for the host to deal.</p>':`<div class="row">${btn('Deal next hand','deal',1)}</div>`:''}<div class="grid7">${hand.map(c=>{const ok=!legal||legal.includes(c);return card(c,{a:active&&ok?`data-a="card" data-v="${c.s},${c.r}"`:'disabled',cls:(g.sel.includes(c)?'sel':'')+(ok?'':' dim')+(g.got.includes(c)?' got':'')})}).join('')}</div>${g.last&&!over?`<div class="melds"><span class="note">Last trick, ${nm[g.last.w]}:</span>${mini(g.last.cards)}</div>`:''}${g.history&&g.history.length?`<table class="sc"><thead><tr><th>Hand</th>${nm.map(n=>`<th>${n}</th>`).join('')}</tr></thead><tbody>${g.history.map((r,i)=>`<tr><td>${i+1}</td>${r.map(n=>`<td>${n}</td>`).join('')}</tr>`).join('')}<tr><th>Total</th>${g.score.map(n=>`<th>${n}</th>`).join('')}</tr></tbody></table>`:''}`},
+ hint(){const g=G.hearts;if(g.wait)return 'Waiting for the table.';if(g.phase==='pass')return 'Consider passing '+this.picks(g.hands[0]).map(label).join(', ')+'.';if(g.phase!=='play'||g.turn!==0)return 'Wait for your turn.';return `Play ${label(this.pick(g,0))} to stay clear of points.`}
 });
 
 /* euchre */
@@ -982,7 +1058,7 @@ const KEYS={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down',' 
 for(const[type,down]of[['keydown',true],['keyup',false]])addEventListener(type,e=>{const k=KEYS[e.key];if(!k||!['stack','vault','run','chase'].includes(view)||e.target.tagName==='INPUT')return;e.preventDefault();if(!(e.repeat&&view!=='stack'))press(k,down)});
 
 /* ---------- Skrilla Stack ---------- */
-const SW=9,SH=15,SHAPES=[['#'],['##'],['###'],['#.','##'],['#.','.#'],['#.#','###'],['.#.','###','.#.'],['##','##']],TONES=['#ff5d73','#8ff0cb','#ffb38a','#c2497a','#5fd3c0','#ff9e80','#b48ad9','#ffd1a8'];
+const SW=9,SH=15,SHAPES=[['#'],['##'],['###'],['#.','##'],['#.','.#'],['#.#','###'],['.#.','###','.#.'],['##','##']],TONES=['#ff3b30','#39d353','#f0fff0','#b3261e','#1f9d3a','#ff6f61','#b3261e','#ff8a80'];
 const stackGame={
  piece(){const coin=Math.random()<.08,i=coin?0:rnd(SHAPES.length);return{m:SHAPES[i].map(r=>[...r].map(c=>c==='#'?1:0)),c:coin?9:i+1}},
  start(){G.stack={w:Array.from({length:SH},()=>Array(SW).fill(0)),next:this.piece(),score:0,rows:0,acc:0,on:false,over:false};this.spawn(G.stack)},
@@ -999,10 +1075,10 @@ const stackGame={
   else if(k==='down')this.down(g);
   else if(k==='fire'){while(this.fits(g,g.p.m,g.x,g.y+1)){g.y++;g.score+=2}this.land(g)}
   this.paint(g);if(g.over)render()},
- paint(g){const cv=document.getElementById('stackcv');if(!cv)return;const c=cv.getContext('2d'),u=30;c.fillStyle='#1a0c2b';c.fillRect(0,0,cv.width,cv.height);
+ paint(g){const cv=document.getElementById('stackcv');if(!cv)return;const c=cv.getContext('2d'),u=30;c.fillStyle='#000000';c.fillRect(0,0,cv.width,cv.height);
   const cell=(x,y,v,k=u,ox=0,oy=0)=>{const X=ox+x*k+k/2,Y=oy+y*k+k/2;c.fillStyle=v===9?'#ffd54a':TONES[v-1];c.beginPath();c.arc(X,Y,k/2-1.5,0,7);c.fill();c.strokeStyle='#0006';c.lineWidth=2;c.beginPath();c.arc(X,Y,k/4,0,7);c.stroke();if(v===9){c.fillStyle='#15171c';c.font=`bold ${k*.55}px sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText('$',X,Y)}};
   g.w.forEach((r,y)=>r.forEach((v,x)=>v&&cell(x,y,v)));if(!g.over)g.p.m.forEach((r,j)=>r.forEach((v,i)=>v&&cell(g.x+i,g.y+j,g.p.c)));
-  c.fillStyle='#8a4bb5';c.fillRect(SW*u,0,2,cv.height);c.fillStyle='#9aa0ab';c.font='14px sans-serif';c.textAlign='left';c.textBaseline='alphabetic';c.fillText('Next',SW*u+14,22);g.next.m.forEach((r,j)=>r.forEach((v,i)=>v&&cell(i,j,g.next.c,22,SW*u+14,34)));
+  c.fillStyle='#2e8b3a';c.fillRect(SW*u,0,2,cv.height);c.fillStyle='#9aa0ab';c.font='14px sans-serif';c.textAlign='left';c.textBaseline='alphabetic';c.fillText('Next',SW*u+14,22);g.next.m.forEach((r,j)=>r.forEach((v,i)=>v&&cell(i,j,g.next.c,22,SW*u+14,34)));
   const t=(l,n,y)=>{c.fillStyle='#9aa0ab';c.font='14px sans-serif';c.fillText(l,SW*u+14,y);c.fillStyle='#e8e6e3';c.font='bold 22px sans-serif';c.fillText(n,SW*u+14,y+26)};t('Score',g.score,140);t('Rows',g.rows,200);t('Level',this.level(g),260)},
  tick(){const g=G.stack;this.paint(g);if(!g.on)return;loop('stack',dt=>{if(G.stack!==g||!g.on)return false;g.acc+=dt;if(g.acc>Math.max(.12,.8-(this.level(g)-1)*.07)){this.down(g);this.paint(g);if(g.over){render();return false}}})},
  act(a){const g=G.stack;if(a==='go'&&!g.over)g.on=!g.on},
@@ -1120,14 +1196,14 @@ const runGame=arcade('run',{W:352,H:384,
  check(g){const l=g.lanes.find(l=>l.y===g.y);if(!l)return;const water=g.y<5,hit=l.xs.some(x=>{const a=x-2;return water?g.x+.5>a&&g.x+.5<a+l.len:g.x+.8>a&&g.x+.2<a+l.len});if(water&&!hit)this.lose(g,'Splash! You fell in the creek.');else if(!water&&hit)this.lose(g,'Honk! Watch the traffic.')},
  update(g,dt){g.t+=dt;const sp=1+(g.level-1)*.18;for(const l of g.lanes)l.xs=l.xs.map(x=>(x+l.v*sp*dt+15)%15);const l=g.lanes.find(l=>l.y===g.y);if(l&&g.y<5){g.x+=l.v*sp*dt;if(g.x<-.5||g.x>10.5)return this.lose(g,'The creek carried you away.')}this.check(g)},
  paint(g){const cv=document.getElementById('arcv');if(!cv)return;const c=cv.getContext('2d'),u=RU,box=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(x,y,w,h)},dot=(x,y,r,f)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()};
-  for(let y=0;y<12;y++)box(0,y*u,this.W,u,y>=1&&y<=4?'#5b2a86':y>=6&&y<=10?'#2a1840':'#2f8f7a');
-  for(let y=7;y<=10;y++)for(let x=6;x<this.W;x+=44)box(x,y*u-1,20,2,'#ff9e80');
-  for(const x of[1,5,9]){c.fillStyle='#ff5d73';c.beginPath();c.moveTo(x*u+2,28);c.lineTo(x*u+16,5);c.lineTo(x*u+30,28);c.fill();dot(x*u+16,23,5,'#ffd54a')}
-  box(4*u,11*u+3,3*u,u-6,'#3a1d5c');
+  for(let y=0;y<12;y++)box(0,y*u,this.W,u,y>=1&&y<=4?'#06301a':y>=6&&y<=10?'#101010':'#1f7a2e');
+  for(let y=7;y<=10;y++)for(let x=6;x<this.W;x+=44)box(x,y*u-1,20,2,'#ff6f61');
+  for(const x of[1,5,9]){c.fillStyle='#ff3b30';c.beginPath();c.moveTo(x*u+2,28);c.lineTo(x*u+16,5);c.lineTo(x*u+30,28);c.fill();dot(x*u+16,23,5,'#ffd54a')}
+  box(4*u,11*u+3,3*u,u-6,'#3a0d0a');
   for(const l of g.lanes)for(const p of l.xs){const X=(p-2)*u,Y=l.y*u,w=l.len*u;
-   if(l.type==='log'){box(X,Y+5,w,22,'#c2497a');dot(X+w-7,Y+16,8,'#ff9e80');box(X+8,Y+11,w-28,2,'#86295a')}
-   else if(l.type==='raft'){for(let i=0;i<w;i+=13)box(X+i,Y+4,11,24,'#8ff0cb');box(X,Y+9,w,3,'#e8e6e3');box(X,Y+20,w,3,'#e8e6e3')}
-   else{const f=l.type==='truck'?'#8ff0cb':l.y%3?'#ff5d73':'#ffb38a',front=l.v>0?X+w-14:X+2;box(X+2,Y+6,w-4,20,f);box(front,Y+9,12,14,'#15171c');for(const wx of[X+9,X+w-9]){dot(wx,Y+6,4,'#0b0c0f');dot(wx,Y+26,4,'#0b0c0f')}}}
+   if(l.type==='log'){box(X,Y+5,w,22,'#b3261e');dot(X+w-7,Y+16,8,'#ff6f61');box(X+8,Y+11,w-28,2,'#6e1410')}
+   else if(l.type==='raft'){for(let i=0;i<w;i+=13)box(X+i,Y+4,11,24,'#39d353');box(X,Y+9,w,3,'#e8e6e3');box(X,Y+20,w,3,'#e8e6e3')}
+   else{const f=l.type==='truck'?'#39d353':l.y%3?'#ff3b30':'#f0fff0',front=l.v>0?X+w-14:X+2;box(X+2,Y+6,w-4,20,f);box(front,Y+9,12,14,'#15171c');for(const wx of[X+9,X+w-9]){dot(wx,Y+6,4,'#0b0c0f');dot(wx,Y+26,4,'#0b0c0f')}}}
   const X=g.x*u+16,Y=g.y*u+17;dot(X+11,Y+7,5,'#9aa0ab');dot(X+13,Y+11,3,'#2b2e36');dot(X-8,Y-9,5,'#9aa0ab');dot(X+8,Y-9,5,'#9aa0ab');dot(X,Y,11,'#b8bec9');box(X-10,Y-5,20,7,'#2b2e36');dot(X-4,Y-2,2,'#fff');dot(X+4,Y-2,2,'#fff');dot(X,Y+6,2.5,'#15171c');
   if(g.carry){dot(X-10,Y+8,6,'#ffd54a');dot(X-10,Y+8,2,'#d9822b')}},
  hint(){const g=G.run;if(g.state==='play')g.state='paused';return g.carry?'Head down to the wooden den at the bottom.':'Head up to any tent for a snack.'}
@@ -1154,15 +1230,15 @@ const chaseGame=arcade('chase',{W:CW*CU,H:CH*CU,
    const[a,b]=this.pos(c),[x,y]=this.pos(me);if(Math.hypot(a-x,b-y)<.65){if(g.fright){g.score+=200;g.msg='Shoo! +200';Object.assign(c,{x:c.home[0],y:c.home[1],d:[0,0],p:0,wait:4})}else{g.lives--;g.msg='A cat caught you!';if(g.lives<1){g.state='over';g.msg=`Game over. You scored ${g.score}.`}else this.place(g);return}}}
   if(!g.left){g.level++;g.score+=500;g.msg='Cellar cleared! Here is the next one.';this.build(g)}},
  paint(g){const cv=document.getElementById('arcv');if(!cv)return;const c=cv.getContext('2d'),u=CU,box=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(x,y,w,h)},dot=(x,y,r,f)=>{c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},tri=(a,f)=>{c.fillStyle=f;c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(a[2],a[3]);c.lineTo(a[4],a[5]);c.fill()};
-  box(0,0,this.W,this.H,'#241238');
-  g.m.forEach((r,y)=>r.forEach((w,x)=>{const X=x*u,Y=y*u;if(w){box(X,Y,u,u,'#6b2f8f');box(X,Y+u/2-1,u,2,'#4a1d68');box(X,Y+u-2,u,2,'#4a1d68');box(X+u/3,Y,2,u/2,'#4a1d68');box(X+2*u/3,Y+u/2,2,u/2,'#4a1d68')}
-    else if(g.food[y][x]===1){tri([X+9,Y+17,X+18,Y+17,X+18,Y+9],'#ffd1a8')}else if(g.food[y][x]===2){dot(X+13,Y+12,7,'#8ff0cb');box(X+6,Y+14,14,4,'#8ff0cb');dot(X+13,Y+20,2.5,'#e8e6e3')}}));
-  for(const k of g.cats){const[a,b]=this.pos(k),X=a*u+13,Y=b*u+14,f=g.fright?(g.fright<2&&(g.fright*5|0)%2?'#e8e6e3':'#8ff0cb'):'#ff5d73';tri([X-10,Y-3,X-9,Y-13,X-2,Y-7],f);tri([X+10,Y-3,X+9,Y-13,X+2,Y-7],f);dot(X,Y,10,f);dot(X-4,Y-2,2.6,'#dfffa0');dot(X+4,Y-2,2.6,'#dfffa0');box(X-4.5,Y-4,1.4,4,'#000');box(X+3.5,Y-4,1.4,4,'#000');box(X-12,Y+3,8,1,'#fff');box(X+4,Y+3,8,1,'#fff');dot(X,Y+3,2,'#7a1f33')}
+  box(0,0,this.W,this.H,'#000000');
+  g.m.forEach((r,y)=>r.forEach((w,x)=>{const X=x*u,Y=y*u;if(w){box(X,Y,u,u,'#1b6b25');box(X,Y+u/2-1,u,2,'#0e2e10');box(X,Y+u-2,u,2,'#0e2e10');box(X+u/3,Y,2,u/2,'#0e2e10');box(X+2*u/3,Y+u/2,2,u/2,'#0e2e10')}
+    else if(g.food[y][x]===1){tri([X+9,Y+17,X+18,Y+17,X+18,Y+9],'#ff8a80')}else if(g.food[y][x]===2){dot(X+13,Y+12,7,'#39d353');box(X+6,Y+14,14,4,'#39d353');dot(X+13,Y+20,2.5,'#e8e6e3')}}));
+  for(const k of g.cats){const[a,b]=this.pos(k),X=a*u+13,Y=b*u+14,f=g.fright?(g.fright<2&&(g.fright*5|0)%2?'#e8e6e3':'#39d353'):'#ff3b30';tri([X-10,Y-3,X-9,Y-13,X-2,Y-7],f);tri([X+10,Y-3,X+9,Y-13,X+2,Y-7],f);dot(X,Y,10,f);dot(X-4,Y-2,2.6,'#dfffa0');dot(X+4,Y-2,2.6,'#dfffa0');box(X-4.5,Y-4,1.4,4,'#000');box(X+3.5,Y-4,1.4,4,'#000');box(X-12,Y+3,8,1,'#fff');box(X+4,Y+3,8,1,'#fff');dot(X,Y+3,2,'#7a1f33')}
   const[a,b]=this.pos(g.me),X=a*u+13,Y=b*u+14;dot(X-8,Y-7,6,'#c7ccd6');dot(X+8,Y-7,6,'#c7ccd6');dot(X-8,Y-7,3,'#e9a7b0');dot(X+8,Y-7,3,'#e9a7b0');dot(X,Y+1,9,'#c7ccd6');dot(X-3.5,Y-1,1.8,'#15171c');dot(X+3.5,Y-1,1.8,'#15171c');dot(X,Y+5,2.4,'#e9a7b0')},
  hint(){const g=G.chase;if(g.state==='play')g.state='paused';return 'Paused. Clear the far side from the cats first, and keep a bell close for emergencies.'}
 });
 const GAMES={run:runGame,chase:chaseGame,doc:doctor,holdem,stack:stackGame,vault,trail,freecell,gin,rummy,deuces,solitaire:sol,spades,hearts,euchre,blackjack,craps,mines,spider,golf,dice,words};
-render();
+if(!netInvite())render();
 </script>
 
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
